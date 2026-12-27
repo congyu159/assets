@@ -1,0 +1,15 @@
+# 本地构建产物
+/dist/
+node_modules/
+
+# 私人账本与备份
+*.json
+*.csv
+*.bak
+*.zip
+
+# 本地环境
+.env
+.env.*
+.DS_Store
+Thumbs.db
